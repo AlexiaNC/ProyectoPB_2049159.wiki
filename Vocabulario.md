@@ -47,3 +47,5 @@
   - Para iterar sobre elementos en matrices u otras estructuras de datos
 
 ***_Para hacer uso dinámico de la memoria_**.
+
+***_New: Hace el puntero dinámico_**.
