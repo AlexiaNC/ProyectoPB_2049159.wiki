@@ -45,4 +45,5 @@
   - Para asignar nuevos objetos
   - Para pasar funciones a otras funciones
   - Para iterar sobre elementos en matrices u otras estructuras de datos
+
 ***_Para hacer uso dinámico de la memoria_**.
