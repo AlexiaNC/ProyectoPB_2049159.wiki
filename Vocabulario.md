@@ -4,8 +4,9 @@
 * Limpiar pantalla = system("cls")
 *Salir = exit(1)
 
-**Bibliotecas**
-* iostream: Biblioteca estándar. Es para Entrada/Salida.
+**Librerías**
+* iostream: Librería estándar. Es para Entrada/Salida.
+* stdio.h: Para usar scanf_s y printf.
 *
 
 **Estructuras de Selección**
@@ -13,3 +14,7 @@
 * If/Else
 * Switch: Lo use para el Menú, y otros casos en los que se requería escoger entre varias opciones.
 
+Ciclos repetitivos
+* For: Realiza las acciones por una cantidad determinada de veces.
+* While: Realiza las acciones **mientras** la condición se cumpla.
+* Do while: Realiza las acciones mínimo una vez y mientras la condición se cumpla.
