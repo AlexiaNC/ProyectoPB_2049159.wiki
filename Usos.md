@@ -31,3 +31,25 @@ for (int i=0; i<2; i++)
 printf "Ingrese matricula \n";
 scanf_s("%d", &FCFM[i].matricula);
 }
+
+**FUNCIONES**
+- Es un bloque de código que realiza alguna operación y puede ser reutilizada.
+- Puede devolver un valor como salida.
+- Puede ser llamada desde cualquier lugar.
+- Los tipos de los valores deben ser compatibles con los tipos usados para definir la función.
+
+Ejemplo
+int resta (int n1, int n2)
+{
+  int res;
+  res=n1-n2;
+  return res; //retorna el resultado
+}
+
+int main()
+{
+  int x, y;
+  printf("Ingrese 2 numeros \n");
+  scanf_s("%d %d", &x, &y);
+  resta (x, y); \\no hace falta ponerlo
+  printf("El resultado es: \n %d", resta(x, y)); \\llama a la función e imprime el resultado (res)
