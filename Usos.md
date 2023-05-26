@@ -3,10 +3,15 @@ Son grupos de variables de _diferentes_ tipos.
 
 struct Nombre
 {
+
   int
+
   float
+
   char
+
 }
+
 
 - struct: Para definir la estructura.
 - Al lado de struct va el nombre que se le dará.
@@ -63,6 +68,7 @@ int resta (int n1, int n2)
 
 }
 
+
 int main()
 
 {
@@ -78,6 +84,7 @@ int main()
   printf("El resultado es: \n %d", resta(x, y)); \\llama a la función e imprime el resultado (res)
 
 }
+
 
 **Funciones tipo void**
 
@@ -112,6 +119,7 @@ void suma()
   printf("El resultado es: \n %d", &res);
 
 }
+
 
 **PUNTEROS**
 - Variable que almacena la dirección de memoria de un objeto.
