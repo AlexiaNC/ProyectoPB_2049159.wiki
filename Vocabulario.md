@@ -33,9 +33,16 @@
   - getline(cin, nombre[i].apellido);
 
 **Funciones**
-Es un bloque de código que realiza alguna operación y puede ser reutilizada.
-Puede ser llamada desde cualquier lugar.
-Los tipos de los valores deben ser compatibles con los tipos usados para definir la función.
+- Es un bloque de código que realiza alguna operación y puede ser reutilizada.
+- Puede ser llamada desde cualquier lugar.
+- Los tipos de los valores deben ser compatibles con los tipos usados para definir la función.
 
 *Funciones tipo void
  - Funciona con cualquier tipo de variable
+
+**Punteros**
+* Variable que almacena la dirección de memoria de un objeto
+  - Para asignar nuevos objetos
+  - Para pasar funciones a otras funciones
+  - Para iterar sobre elementos en matrices u otras estructuras de datos
+***_Para hacer uso dinámico de la memoria_**.
