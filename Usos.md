@@ -124,6 +124,7 @@ void suma()
 **PUNTEROS**
 - Variable que almacena la dirección de memoria de un objeto.
 - Es para uso dinámico de la memoria.
+
 **Para declarar punteros se usa un asterisco (*):**
 
 string *nombre;
