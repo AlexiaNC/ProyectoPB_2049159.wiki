@@ -53,3 +53,29 @@ int main()
   scanf_s("%d %d", &x, &y);
   resta (x, y); \\no hace falta ponerlo
   printf("El resultado es: \n %d", resta(x, y)); \\llama a la función e imprime el resultado (res)
+}
+
+**Funciones tipo void**
+Funciona con cualquier tipo de variable
+
+Ejemplo
+void suma();
+using namespace std;
+int main()
+{
+  suma();
+}
+void suma()
+{
+  int n1, n2, res;
+  printf("Ingrese 2 números \n");
+  scanf_s("%d %d", &n1, &n2);
+  res=n1+n2;
+  printf("El resultado es: \n %d", &res);
+}
+
+**PUNTEROS**
+- Variable que almacena la dirección de memoria de un objeto.
+- Es para uso dinámico de la memoria.
+**Para declarar punteros se usa un asterisco (*):**
+string *nombre;
