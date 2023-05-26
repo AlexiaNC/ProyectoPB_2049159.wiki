@@ -11,6 +11,7 @@
 * conio.h
 * string: Para string
 * string.h: Para string
+* wchar.h
 
 **Estructuras de Selección**
 * If
@@ -35,3 +36,6 @@
 Es un bloque de código que realiza alguna operación y puede ser reutilizada.
 Puede ser llamada desde cualquier lugar.
 Los tipos de los valores deben ser compatibles con los tipos usados para definir la función.
+
+*Funciones tipo void
+ - Funciona con cualquier tipo de variable
