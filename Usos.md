@@ -2,15 +2,10 @@
 Son grupos de variables de _diferentes_ tipos.
 
 struct Nombre
-
 {
-
   int
-
   float
-
   char
-
 }
 
 - struct: Para definir la estructura.
