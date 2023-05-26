@@ -48,4 +48,4 @@
 
 ***_Para hacer uso dinámico de la memoria_**.
 
-***_New: Hace el puntero dinámico_**.
+***_New: Hace el arreglo dinámico_**.
