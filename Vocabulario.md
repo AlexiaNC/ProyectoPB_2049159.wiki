@@ -8,10 +8,12 @@
 * iostream: Librería estándar. Es para Entrada/Salida.
 * stdio.h: Para usar scanf_s y printf.
 * cmath: Operaciones matemáticas.
-* conio.h
+* conio.h: Para getch
 * string: Para string
 * string.h: Para string
-* wchar.h
+* wchar.h: Para agregar cadenas de caracteres
+* fstream: Para crear archivos
+* stdlib.h: Para buscar y ordenar datos
 
 **Estructuras de Selección**
 * If
